@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env/
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebooks
+*.ipynb_checkpoints
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.pdf
+*.synctex.gz
+latex/figures/*.pdf
+latex/figures/*.png
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Videos and large files
+videos/
+videos copy/
+*.mp4
+*.avi
+*.mov
+
+# CSV and experiment results
+*.csv
+
+# Other
+*.zip
+*.tar.gz
